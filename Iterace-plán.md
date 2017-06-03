@@ -14,9 +14,13 @@ Hledaní chyb v HTML kódu - Martina Bečaverová
 ***
 ### 4. 22.5.2017
 Úprava SQL scriptu - Peter Laštovka  
-Úprava chyb v HTML kódu pro strojové čtení - všichni členové  
-Úprava specifikace verze 1.2 - všichni členové
+Oprava chyb v HTML kódu pro strojové čtení - všichni členové  
+Úprava specifikace verze 1.2 - všichni členové  
 
+***
+### 5. 31.5.2017
+Oprava chyb v HTML kódu pro strojové čtení - všichni členové  
+Úprava specifikace verze 1.3 - všichni členové
 
 
 
