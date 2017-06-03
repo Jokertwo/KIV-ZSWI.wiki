@@ -8,8 +8,8 @@ Naším výsledným produktem bude upravení stávající šablony WordPress pou
 
 ## 1.4	Odkazy
 
-•	https://cs.wordpress.org  	Odkaz na stránky WordPress.
-•	http://wave.webaim.org/   	Validační web pro strojové čtení.
+•	https://cs.wordpress.org  	Odkaz na stránky WordPress.  
+•	http://wave.webaim.org/   	Validační web pro strojové čtení.  
 •	http://w3.org			Validační web pro HTML
 # 2.	Obecný popis
 ## 2.1	Kontext systému
