@@ -48,8 +48,7 @@ Tento úkol má střední prioritu.
 	Nalezení a oprava chyb v stávajícím kóde HTML.
 
 ## 3.3 Validace CSS
-	Upravení stávajících kaskádových stylu, tak aby odpovídali standardizaci W3C  
-a byli plně kompatibilní s CSS3
+	Upravení stávajících kaskádových stylu, tak aby odpovídali standardizaci W3C  a byli plně kompatibilní s CSS3
 ### 3.3.1	Priorita
 Tento úkol má nízku prioritu.
 ### 3.3.2	Funkční požadavky
