@@ -21,6 +21,13 @@ Oprava chyb v HTML kódu pro strojové čtení - všichni členové
 ### 5. 31.5.2017
 Oprava chyb v HTML kódu pro strojové čtení - všichni členové  
 Úprava specifikace verze 1.3 - všichni členové
+***
+### 6. 3.6.2017
+Testování - všichni členové
+Dokončení specifikace 1.4 - všichni členové
+
+
+
 
 
 
