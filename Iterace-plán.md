@@ -1,0 +1,26 @@
+### 1. 27.3.2017
+Seznámení se ze zadáním - všichni členové  
+***
+### 2. 10.4.2017
+Seznámení se s WordPress - všichni členové  
+Prozkoumaní databáze - všichni členové  
+Příprava specifikace verze 1.0 - všichni členové  
+***
+### 3. 1.5.2017
+Vytvoření github repozitory - Peter Laštovka    
+Vytvoření SQL scriptu - Peter Laštovka  
+Hledaní chyb v HTML kódu - Martina Bečaverová
+Úprava specifikace verze 1.1 - všichni členové  
+***
+### 4. 22.5.2017
+Úprava SQL scriptu - Peter Laštovka  
+Úprava chyb v HTML kódu pro strojové čtení - všichni členové  
+Úprava specifikace verze 1.2 - všichni členové
+
+
+
+
+
+
+
+
