@@ -1,1 +1,1 @@
-Welcome to the ZSWI wiki!
+Naším výsledným produktem bude upravení stávající šablony WordPress používanou webem Czech American TV, tak aby byla strojové čitelná pro potřeby zrakově postižených. Ověřit kompatibilitu pomocí W3C http://validator.w3c.org/ certifikace a strojového čtení http://wave.webaim.org/
