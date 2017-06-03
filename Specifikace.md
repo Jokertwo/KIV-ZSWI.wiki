@@ -39,7 +39,7 @@ Tento úkol má vysokou prioritu.
 	Nalezení a oprava chyb v stávající šabloně pro strojový čtení.
 	
 ## 3.2	Opravení zdrojového kódu pro validator.w3.org
-Upravení stávající šablony, tak aby odpovídala standardizaci W3C a byla plně kompatibilní s HTML5
+Upravení stávající šablony, tak aby odpovídala standardizaci W3C a byla plně kompatibilní s HTML5.
 
 ### 3.2.1	Priorita
 Tento úkol má střední prioritu.
@@ -48,7 +48,7 @@ Tento úkol má střední prioritu.
 	Nalezení a oprava chyb v stávajícím kóde HTML.
 
 ## 3.3 Validace CSS
-	Upravení stávajících kaskádových stylu, tak aby odpovídali standardizaci W3C  a byli plně kompatibilní s CSS3
+	Upravení kaskádových stylu, tak aby odpovídali standardizaci W3C  a byli plně kompatibilní s CSS3.
 ### 3.3.1	Priorita
 Tento úkol má nízku prioritu.
 ### 3.3.2	Funkční požadavky
