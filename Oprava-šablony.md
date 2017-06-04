@@ -7,7 +7,7 @@ Prováděné úpravy šablony byly testovány a prováděny pouze na testovacím
 <h3>Seznam</h3>
 Seznam upravených .php souborů:
 <ul>
-<li><a href="https://github.com/Jokertwo/ZSWI/tree/master/PHP"> [carousel.php]</a></li>
+<li><a href="https://github.com/Jokertwo/ZSWI/blob/master/PHP/carousel.php"> [carousel.php]</a></li>
 <li>function.php</li>
 <li>footer.php</li>
 <li>header.php</li>
