@@ -21,7 +21,8 @@ Oprava chyb v HTML kódu pro strojové čtení - všichni členové
 ***
 ### 5. 31.5.2017
 Oprava chyb v HTML kódu pro strojové čtení - všichni členové  
-Úprava specifikace verze 1.3 - všichni členové
+Úprava specifikace verze 1.3 - všichni členové  
+Prozkoumaní CSS stylu - Martina Bečaverová
 ***
 ### 6. 3.6.2017
 Testování - všichni členové
