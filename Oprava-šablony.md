@@ -18,4 +18,5 @@ Seznam upravených .php souborů:
 </ul>
 <h3>Původní soubory</h3>
 Odkaz na repozitář obsahující původní soubory.
+Odkaz je <a href="https://github.com/Jokertwo/ZSWI/tree/master/PHP/Old_php">zde</a>
 
