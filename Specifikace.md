@@ -4,7 +4,7 @@ Czech-American TV je nekomerční zahraniční stanice, kterou založil producen
 ## 1.2	Cílové publikum, návod ke čtení
 Tato specifikace je určena pro administrátory webu http://www.catvusa.com. 
 ## 1.3	Rozsah projektu
-Naším výsledným produktem bude upravení stávající šablony WordPress používanou webem Czech American TV, tak aby byla strojové čitelná pro potřeby zrakově postižených. Ověřit kompatibilitu pomocí W3C certifikace a strojového čtení http://wave.webaim.org/
+Naším výsledným produktem bude upravení stávající šablony WordPress používanou webem Czech American TV tak, aby byla strojově čitelná pro potřeby zrakově postižených a ověřit kompatibilitu pomocí W3C certifikace a strojového čtení http://wave.webaim.org/
 
 ## 1.4	Odkazy
 
@@ -15,7 +15,7 @@ Naším výsledným produktem bude upravení stávající šablony WordPress pou
 ## 2.1	Kontext systému
 Stránky catvusa.com jsou veřejné stránky určené pro všechny, kteří se chtějí dozvědět více o České republice.
 ## 2.2	Funkce produktu
-Produkt zlepší strojové čtení webu http://www.catvusa.com. Odstraní chyby nevyhovující standardu HTML5.
+Produkt zlepší strojové čtení webu http://www.catvusa.com a také odstraní chyby nevyhovující standardu HTML5.
 ## 2.3	Třídy uživatelů
 Projekt je zaměřen pro nevidomé návštěvníky webu http://www.catvusa.com používající hlasové čtečky pro prohlížení internetových stránek.
 ## 2.4	Provozní prostředí
@@ -27,7 +27,7 @@ Z důvodu zpětné komptability se staršími prohlížeči je nutné používat
 ## 2.6	Uživatelská dokumentace 
 Uveďte seznam všech součástí uživatelské dokumentace, která se bude se systémem dodávat (uživatelské manuály, online nápověda, průvodci, atd.)
 ## 2.7	Předpoklady a závislosti
-Projekt bude vypracován pouze na testovacím webu, který není nejaktuálnější verzí současného stavu stránek catvusa.com. Nelze tedy zaručit tedy zaručit plnou kompatibilitu.
+Projekt bude vypracován pouze na testovacím webu, který není nejaktuálnější verzí současného stavu stránek catvusa.com. Nelze tedy zaručit plnou kompatibilitu.
 # 3.	Funkce systému
 ## 3.1	Strojové čtení webu
 Doplnit všem obrázkům vyskytujících se na daných webových stránkách atribut „alt“ (Alternativní popis obrázku), pokud se tam nenachází.
@@ -36,7 +36,7 @@ Doplnit všem obrázkům vyskytujících se na daných webových stránkách atr
 Tento úkol má vysokou prioritu.
 ### 3.1.2	Funkční požadavky
 * Požadavek 1: 
-	Nalezení a oprava chyb v stávající šabloně pro strojový čtení.
+	Nalezení a oprava chyb ve stávající šabloně pro strojové čtení.
 	
 ## 3.2	Opravení zdrojového kódu pro validator.w3.org
 Upravení stávající šablony, tak aby odpovídala standardizaci W3C a byla plně kompatibilní s HTML5.
@@ -45,15 +45,15 @@ Upravení stávající šablony, tak aby odpovídala standardizaci W3C a byla pl
 Tento úkol má střední prioritu.
 ### 3.2.2	Funkční požadavky
 * Požadavek 1: 
-	Nalezení a oprava chyb v stávajícím kóde HTML.
+	Nalezení a oprava chyb ve stávajícím kóde HTML.
 
 ## 3.3 Validace CSS
-Upravení stávajících kaskádových stylu, tak aby odpovídali standardizaci W3C a byli plně kompatibilní s CSS3.
+Upravení stávajících kaskádových stylů tak, aby odpovídaly standardizaci W3C a byly plně kompatibilní s CSS3.
 ### 3.3.1	Priorita
 Tento úkol má nízku prioritu.
 ### 3.3.2	Funkční požadavky
 * Požadavek 1: 
-	Nalezení a oprava chyb v stávajících kaskádových stylech.
+	Nalezení a oprava chyb ve stávajících kaskádových stylech.
 # 4.	Požadavky na vnější rozhraní
 Požadavky na vnější rozhraní nejsou zadavatelem požadovány.
 # 5.	Další parametrické požadavky
