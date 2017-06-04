@@ -1,8 +1,8 @@
 <h1>Popis</h1> 
-Podle zadání jsme opravili šablonu webu www.catvusa.com tak aby prošla validací HTML5 bez chyby. Ve výpisu dále se nachází seznam všech upravených souborů, včetně odkazu na původní soubory. 
+Podle zadání jsme opravili šablonu webu www.catvusa.com tak, aby prošla validací HTML5 bez chyby. Ve výpisu se dále nachází seznam všech upravených souborů, včetně odkazu na původní soubory. 
 
 <h4>Omezení</h4>
-Prováděné úpravy šablony byly testovány a prováděny pouze na testovacím serveru. Nelze tedy zaručit plnou kompatibilitu s původním webem <a href="http://catvusa.com">www.catvusa.com</a>.
+Prováděné úpravy šablony byly testovány pouze na testovacím serveru. Nelze tedy zaručit plnou kompatibilitu s původním webem <a href="http://catvusa.com">www.catvusa.com</a>.
 
 <h3>Seznam</h3>
 Seznam upravených .php souborů:
