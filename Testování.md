@@ -4,7 +4,7 @@ Cílem testování je ověřit kompatibilitu pomocí strojového čtení http://
 ***
 # Experiment 2
 Cílem testování je ověřit kompatibilitu pomocí W3C certifikace https://validator.w3.org/  
-Podle výpisu [chyb](https://github.com/Jokertwo/ZSWI/blob/master/Results/Showing%20results%20for%20147.228.65.pdf) je vidět, že většina chyb se týká opět obrázku, ve kterých chybí atribut __src, ve kterém se uchovává cesta k jednotlivým obrázkům. Tento atribut byl nahrazen data-src, který plní stejnou úlohu, ale načítá obrázek až v té chvíli když se má skutečně zobrazit. Pro validnost stránky jsme se rozhodli doplnit atribut __src do tagu obrázku ****<img> s prázdnou hodnotou.
+Podle výpisu [chyb](https://github.com/Jokertwo/ZSWI/blob/master/Results/Showing%20results%20for%20147.228.65.pdf) je vidět, že většina chyb se týká opět obrázku, ve kterých chybí atribut __src, ve kterém se uchovává cesta k jednotlivým obrázkům. Tento atribut byl nahrazen data-src, který plní stejnou úlohu, ale načítá obrázek až v té chvíli když se má skutečně zobrazit. Pro validnost stránky jsme se rozhodli doplnit atribut __src do tagu obrázku ****img s prázdnou hodnotou.
 ***
 # Experiment 3
 Cílem testování je ověřit kompatibilitu pomocí W3C certifikace https://jigsaw.w3.org/css-validator/  
