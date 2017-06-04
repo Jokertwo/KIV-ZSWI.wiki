@@ -8,9 +8,9 @@ Prozkoumaní databáze - všichni členové
 Příprava specifikace verze 1.0 - všichni členové  
 ***
 ### 3. 1.5.2017
-Seznámeni se s Githubem - všichni členové 
+Seznámeni se s Githubem - všichni členové   
 Vytvoření SQL scriptu - Peter Laštovka  
-Hledaní chyb v HTML kódu - Martina Bečaverová
+Hledaní chyb v HTML kódu - Martina Bečaverová  
 Úprava specifikace verze 1.1 - všichni členové  
 ***
 ### 4. 22.5.2017
