@@ -12,11 +12,6 @@ Wordpress šablona používá několik tříd kaskádových stylu.
 * animate.3.min.css verze=4.7.5
 * front.css verze=4.7.5
 ## Výpis chyb
-### Styly.css
-### Bootstrap.min.css
-### Animate.3.min.css
-### Front.css
-
-
-
+https://jigsaw.w3.org/css-validator/validator?uri=www.catvusa.com&profile=css3&usermedium=all&warning=1&vextwarning=&lang=cs  
+Tyhle chyby nebylo možné odstranit z důvodů, že šablony Wordpressu jsou optimalizovaný pro většinu prohlížečů, například Internet Explorer, Google Chrome, Opera, FireFox. Ve stylech nebyli nalezený žádné logické, či syntaktické chyby, ale validátor https://jigsaw.w3.org/ nemá implementované některé částí pro jednotlivé prohlížeče. Validátor nedokáže pro Internet Explorer zpracovat filtry, které jsou v prohlížeči implementovány. Po odstranění tyhle části kódů se nám povedlo styly úspěšně validovat bez chyb, ale stránky se ve starších prohlížečích Internet Explorer nezobrazovali správně. Proto jsme se rozhodli tyhle chyby ignorovat.
 
