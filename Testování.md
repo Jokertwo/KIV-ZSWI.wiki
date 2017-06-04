@@ -3,6 +3,7 @@ Cílem testování je ověřit kompatibilitu pomocí strojového čtení http://
 ***
 # Experiment 2
 Cílem testování je ověřit kompatibilitu pomocí W3C certifikace https://validator.w3.org/
+Výpis [chyb](https://github.com/Jokertwo/ZSWI/blob/master/Results/Showing%20results%20for%20147.228.65.pdf).
 ***
 # Experiment 3
 Cílem testování je ověřit kompatibilitu pomocí W3C certifikace https://jigsaw.w3.org/css-validator/  
