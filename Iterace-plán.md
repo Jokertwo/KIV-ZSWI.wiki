@@ -25,7 +25,7 @@ Oprava chyb v HTML kódu pro strojové čtení - všichni členové
 Prozkoumaní CSS stylu - Martina Bečaverová
 ***
 ### 6. 3.6.2017
-Testování - všichni členové
+Testování - všichni členové  
 Dokončení specifikace 1.4 - všichni členové
 
 
