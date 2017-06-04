@@ -15,7 +15,7 @@ Seznam upravených .php souborů:
 <li><a href="https://github.com/Jokertwo/ZSWI/blob/master/PHP/sidebar.php">sidebar.php</a></li>
 <li><a href="https://github.com/Jokertwo/ZSWI/blob/master/PHP/top-banners.php">top-banners.php</a></li>
 
-
-
 </ul>
+<h3>Původní soubory</h3>
+Odkaz na repozitář obsahující původní soubory.
 
