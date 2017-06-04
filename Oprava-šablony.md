@@ -2,7 +2,7 @@
 Podle zadání jsme opravili šablonu webu www.catvusa.com tak aby prošla validací HTML5 bez chyby. Ve výpisu dále se nachází seznam všech upravených souboru s popisem toho, jak byl daný soubor upraven včetně odkazu na původní soubor.
 
 <h4>Omezení</h4>
-Prováděné úpravy šablony byly testovány a prováděny pouze na testovacím serveru. Nelze tedy zaručit plnou kompatibilitu s původním webem <a href="www.catvusa.com">www.catvusa.com</a>.
+Prováděné úpravy šablony byly testovány a prováděny pouze na testovacím serveru. Nelze tedy zaručit plnou kompatibilitu s původním webem <a href="https://www.catvusa.com">www.catvusa.com</a>.
 
 <h3>Seznam</h3>
 Seznam upravených .php souborů:
