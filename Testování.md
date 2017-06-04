@@ -1,6 +1,6 @@
 # Experiment 1
 Cílem testování je ověřit kompatibilitu pomocí strojového čtení http://wave.webaim.org/report#/catvusa.com  
-Úkolem bylo doplnit alternativní popisky ke většině obrázkům. Podrobní postup opravy této chyby je popsán v dokumentu [Popis SQL skriptu](https://github.com/Jokertwo/ZSWI/wiki/Popis-SQL-skriptu). Pro řádné otestování je potřeba nahrát skript do databáze stránek www.catvusa.com. 
+Úkolem bylo doplnit alternativní popisky ke většině obrázkům. Podrobní postup opravy této chyby je popsán v dokumentu [Popis SQL skriptu](https://github.com/Jokertwo/ZSWI/wiki/Popis-SQL-skriptu). Pro řádné otestování je potřeba nahrát skript do databáze stránek www.catvusa.com a otestovat jej.
 ***
 # Experiment 2
 Cílem testování je ověřit kompatibilitu pomocí W3C certifikace https://validator.w3.org/  
