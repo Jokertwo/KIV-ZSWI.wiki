@@ -3,11 +3,11 @@ Podle zadání jsme opravili šablonu webu www.catvusa.com tak aby prošla valid
 
 <h4>Omezení</h4>
 Prováděné úpravy šablony byly testovány a prováděny pouze na testovacím serveru. Nelze tedy zaručit plnou kompatibilitu s původním webem www.catvusa.com.
-[carousel.php](https://github.com/Jokertwo/ZSWI/blob/master/PHP/carousel.php)
+<a href="www.seznam.cz"> test</a>
 <h3>Seznam</h3>
 Seznam upravených .php souborů:
 <ul>
-<li>[carousel.php](https://github.com/Jokertwo/ZSWI/blob/master/PHP/carousel.php)</li>
+<li>[carousel.php](carousel.md)</li>
 <li>function.php</li>
 <li>footer.php</li>
 <li>header.php</li>
