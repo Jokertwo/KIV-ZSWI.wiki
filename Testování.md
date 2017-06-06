@@ -7,7 +7,7 @@ Cílem testování je ověřit kompatibilitu pomocí W3C certifikace https://val
 Podle výpisu [chyb](https://github.com/Jokertwo/ZSWI/blob/master/Results/Showing%20results%20for%20147.228.65.pdf) je vidět, že většina chyb se týká opět obrázků, ve kterých chybí atribut __src__, ve kterém se uchovává cesta k jednotlivým obrázkům. Tento atribut byl nahrazen __data-src__, který plní stejnou úlohu, ale načítá obrázek až v té chvíli, kdy se má skutečně zobrazit. Pro validnost stránky jsme se rozhodli doplnit atribut __src__ do tagu obrázku ****< img >**** s prázdnou hodnotou.
 ***
 # Experiment 3
-Cílem testování je ověřit kompatibilitu pomocí W3C certifikace https://jigsaw.w3.org/css-validator/.  
+Cílem testování je ověřit kompatibilitu pomocí W3C certifikace http://www.css-validator.org/validator.html.cs.  
 Wordpress šablona používá několik tříd kaskádových stylů. 
 * styly.css
 * bootstrap.min.css verze=4.7.5  
